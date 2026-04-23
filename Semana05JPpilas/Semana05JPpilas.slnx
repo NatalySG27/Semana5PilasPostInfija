@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Clases/Clases.csproj" />
+  <Project Path="Ejecucion/Ejecucion.csproj" />
+  <Project Path="Notaciones-Infija/Notaciones-Infija.csproj" />
+</Solution>

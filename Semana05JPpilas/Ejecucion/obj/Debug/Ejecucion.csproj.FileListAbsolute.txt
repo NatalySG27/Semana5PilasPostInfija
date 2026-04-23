@@ -1,0 +1,9 @@
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Ejecucion\bin\Debug\Ejecucion.exe
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Ejecucion\bin\Debug\Ejecucion.pdb
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Ejecucion\bin\Debug\Clases.dll
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Ejecucion\bin\Debug\Clases.pdb
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Ejecucion\obj\Debug\Ejecucion.csproj.AssemblyReference.cache
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Ejecucion\obj\Debug\Ejecucion.csproj.CoreCompileInputs.cache
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Ejecucion\obj\Debug\Ejecucion.csproj.Up2Date
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Ejecucion\obj\Debug\Ejecucion.exe
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Ejecucion\obj\Debug\Ejecucion.pdb

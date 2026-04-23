@@ -1,0 +1,9 @@
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Notaciones-Infija\bin\Debug\Notaciones-Infija.exe
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Notaciones-Infija\bin\Debug\Notaciones-Infija.pdb
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Notaciones-Infija\bin\Debug\Clases.dll
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Notaciones-Infija\bin\Debug\Clases.pdb
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Notaciones-Infija\obj\Debug\Notaciones-Infija.csproj.AssemblyReference.cache
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Notaciones-Infija\obj\Debug\Notaciones-Infija.csproj.CoreCompileInputs.cache
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Notaciones-Infija\obj\Debug\Notacion.6957CCBA.Up2Date
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Notaciones-Infija\obj\Debug\Notaciones-Infija.exe
+C:\Users\UCC20412\Desktop\Diseño\Semana05JPpilas\Notaciones-Infija\obj\Debug\Notaciones-Infija.pdb
